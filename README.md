@@ -28,7 +28,7 @@ Find elements by name inside the model files you choose, and see how many were s
 1. **Step 1 – Model files:** type part of a file name, e.g. `ST` (structural) or `ST;AR`. Files nested inside an NWD are listed too. Leave empty for all files, or click files to use only some.
 2. **Step 2 – Element name:** type the name you are looking for.
 3. Press **Search & Select** (or Enter). The window shows the number of selected elements.
-4. Use **Zoom to result**, **Show only result**, **Hide result** or **Show all**. Leave Step 2 empty to select whole model files.
+4. Use **Zoom to result**, **Show only result**, **Hide result** or **Show all**. **Tip:** leave Step 2 empty and the buttons work on the Step 1 files directly. Type `ST` in Step 1 and press **Show only result** to see only the structural files.
 
 | You type | It finds |
 |---|---|
