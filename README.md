@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TripleS-BIM/Navisworks-Coordination-Tools/raw/main/Navisworks_Coordination_Tools%20.zip"><b>⬇️ Download the latest version</b></a>
+  <a href="https://github.com/TripleS-BIM/Navisworks-Coordination-Tools/raw/main/Navisworks_Coordination_Tools_V.02.zip"><b>⬇️ Download the latest version</b></a>
   &nbsp;·&nbsp;
   <a href="https://youtu.be/XH0S5vG-84Y">▶️ Watch the 2-minute demo</a>
   &nbsp;·&nbsp;
@@ -59,7 +59,7 @@ Tip: right-click the button → **Add to Quick Access Toolbar**.
 
 ## ⬇️ Install
 
-1. Download **Navisworks_Coordination_Tools.zip** from [this link](https://github.com/TripleS-BIM/Navisworks-Coordination-Tools/raw/main/Navisworks_Coordination_Tools%20.zip).
+1. Download **Navisworks_Coordination_Tools_V.02.zip** from [this link](https://github.com/TripleS-BIM/Navisworks-Coordination-Tools/raw/main/Navisworks_Coordination_Tools_V.02.zip).
 2. Close Navisworks.
 3. Extract the zip and double-click **Install.bat**.
 4. Open Navisworks 2025, 2026 or 2027 → **Tool add-ins** tab.
